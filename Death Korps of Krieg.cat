@@ -2194,13 +2194,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
         </entryLink>
       </entryLinks>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="3f48-b577-d266-536a" name="Death Rider Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="135">
       <infoLinks>
@@ -2523,13 +2516,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
         </entryLink>
       </entryLinks>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="7b02-b3fc-b077-39a7" name="Heavy Weapons Platoon" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="137">
       <categoryLinks>
@@ -2653,13 +2639,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </modifiers>
         </selectionEntry>
       </selectionEntries>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="9728-1c2b-ffa3-88c4" name="Bombard Battery" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="142">
       <categoryLinks>
@@ -2745,13 +2724,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="4d9e-02e2-cbec-1dbe" name="Ordnance Battery" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="142">
       <infoLinks>
@@ -2778,13 +2750,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
         </entryLink>
       </entryLinks>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="b7fe-361b-0789-3730" name="Heavy Mortar Battery" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="135">
       <profiles>
@@ -2814,13 +2779,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
         </entryLink>
       </entryLinks>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="22a7-6743-1bed-6fc9" name="Heavy Quad Launcher Battery" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="135">
       <profiles>
@@ -2851,13 +2809,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
         </entryLink>
       </entryLinks>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
     <selectionEntry id="c00f-6e54-dfbc-e222" name="Super Heavy Detachment" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="143">
       <categoryLinks>
@@ -3466,11 +3417,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition type="atLeast" value="1" field="selections" scope="force" childId="7a0f-60e9-0b8f-41f9" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
