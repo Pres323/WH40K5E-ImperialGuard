@@ -12,5 +12,5 @@ A copy of [AnonymousCheese/WH40K5E](https://github.com/AnonymousCheese/WH40K5E) 
 Super-heavy vehicles and titans are taken in the game system's Apocalypse force in the Imperial
 Guard catalogue. Each Krieg list has its own force, which includes a Super Heavy Detachment slot.
 
-Known issue: the Marauder has the Marauder Bomber's weapons but the Marauder Destroyer's cost
-(425 pts; Army Builder prices the Bomber at 400).
+The Marauder is one entry: choose the Marauder Bomber (400 pts) or the Marauder Destroyer
+(425 pts), each with its own weapons and options.

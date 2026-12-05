@@ -5,10 +5,7 @@ Imperial Armour Volume Seven), built from Army Builder's data for the list and c
 against Army Builder; where they differ the catalogue follows the book
 (nrgen/known_differences.yaml): Leman Russ sponsons in pairs, the command squads' heavy
 weapons teams and transports, two Grenadier special weapons. The Super Heavy Detachment is
-taken in the list's own force.
-Known issue: the Marauder (shared with the Imperial Guard catalogue) has the Marauder
-Bomber's weapons but the Marauder Destroyer's cost (425 pts; Army Builder prices the Bomber
-at 400).</readme>
+taken in the list's own force.</readme>
   <publications>
     <publication id="162f-bddd-d39a-be72" name="Codex: Imperial Guard (5th edition)" shortName="C:IG" publisher="Games Workshop" publicationDate="2009"/>
     <publication id="0db0-eb6c-a655-6cfe" name="Warhammer 40,000 rulebook (5th edition)" shortName="WH40K" publisher="Games Workshop" publicationDate="2008"/>
@@ -3070,7 +3067,7 @@ at 400).</readme>
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="a7e4-31b4-0daf-efb8" name="Marauder Bomber" hidden="false" collective="false" import="true" targetId="60ad-a3b3-2860-83b5" type="selectionEntry">
+            <entryLink id="a7e4-31b4-0daf-efb8" name="Marauder" hidden="false" collective="false" import="true" targetId="60ad-a3b3-2860-83b5" type="selectionEntry">
               <constraints>
                 <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="305e-5a71-dc02-9860" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
@@ -9521,9 +9518,9 @@ at 400).</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="60ad-a3b3-2860-83b5" name="Marauder Bomber" hidden="false" collective="false" import="true" type="unit" publicationId="996c-49f2-13a7-edd7" page="240">
+    <selectionEntry id="60ad-a3b3-2860-83b5" name="Marauder" hidden="false" collective="false" import="true" type="unit" publicationId="996c-49f2-13a7-edd7" page="234">
       <profiles>
-        <profile id="9245-fa8c-80e7-aa5b" name="Marauder Bomber" hidden="false" typeId="4f6f-b40f-36fb-7ece" typeName="Super-Heavy Vehicle">
+        <profile id="78f5-c60a-4946-ac36" name="Marauder" hidden="false" typeId="4f6f-b40f-36fb-7ece" typeName="Super-Heavy Vehicle">
           <characteristics>
             <characteristic name="BS" typeId="c083-0548-101e-0f69">3</characteristic>
             <characteristic name="F" typeId="ccd0-0f66-453c-e26b">10</characteristic>
@@ -9543,78 +9540,144 @@ at 400).</readme>
         <categoryLink id="1850-3b91-e304-c211" name="Forgeworld" hidden="false" targetId="1d90-693c-460a-0301" primary="false"/>
       </categoryLinks>
       <costs>
-        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="425"/>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="400"/>
       </costs>
-      <entryLinks>
-        <entryLink id="17b2-766c-3d00-3d03" name="Twin-linked Heavy Bolters" hidden="false" collective="false" import="true" targetId="30ce-9185-53ed-c63e" type="selectionEntry">
-          <constraints>
-            <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="4adc-b01b-55d0-be92" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-            <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="9b09-175e-bac9-6eca" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-          </constraints>
-        </entryLink>
-        <entryLink id="b1cd-8a59-8487-7a03" name="Twin-linked Lascannon" hidden="false" collective="false" import="true" targetId="3d72-886c-4e47-16b4" type="selectionEntry">
-          <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="79fd-4ef2-87ef-5fe8" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="cb09-e0e7-368a-6e76" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-          </constraints>
-        </entryLink>
-      </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="f3a7-2f1f-0095-ff2d" name="Bomb load" hidden="false" collective="false" import="true" defaultSelectionEntryId="7582-0638-a45d-d264">
+        <selectionEntryGroup id="01c6-1d0f-ac89-8718" name="Pattern" hidden="false" collective="false" import="true" defaultSelectionEntryId="e828-71c3-6f0f-2fec">
           <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="2e7c-9028-70d7-0b6d" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1adc-79db-1cd1-51b1" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="a0f8-208f-f80e-1c43" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1d23-8c89-a251-b5c0" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
-          <entryLinks>
-            <entryLink id="7582-0638-a45d-d264" name="Standard bomb load" hidden="false" collective="false" import="true" targetId="4da0-6c7e-5e2e-e08f" type="selectionEntry">
+          <selectionEntries>
+            <selectionEntry id="e828-71c3-6f0f-2fec" name="Marauder Bomber" hidden="false" collective="false" import="true" type="upgrade" publicationId="996c-49f2-13a7-edd7" page="234">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5c24-4b53-4ed6-9311" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="0f5f-0b9f-a9c2-a823" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
-            </entryLink>
-            <entryLink id="8768-a35f-23c6-9354" name="Two Hellstorm bombs (heavy load)" hidden="false" collective="false" import="true" targetId="91e4-ec7b-a484-5496" type="selectionEntry">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="0"/>
+              </costs>
+              <entryLinks>
+                <entryLink id="4c65-819a-ef52-e632" name="Twin-linked Heavy Bolters" hidden="false" collective="false" import="true" targetId="30ce-9185-53ed-c63e" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="cfb9-ce2d-a260-1e25" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="e3ec-a275-ee63-0272" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="2fe1-1295-b23c-8f91" name="Twin-linked Lascannon" hidden="false" collective="false" import="true" targetId="3d72-886c-4e47-16b4" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="3345-d1d4-21d7-5268" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="9f7c-602b-ee8a-b0ac" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="aba8-a05d-6ae7-5e56" name="Bomb load" hidden="false" collective="false" import="true" defaultSelectionEntryId="8e03-6a9a-03aa-0859">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="e8b6-8d5d-de40-8f1c" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3b98-196d-6540-7ae5" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="8e03-6a9a-03aa-0859" name="Standard bomb load" hidden="false" collective="false" import="true" targetId="4da0-6c7e-5e2e-e08f" type="selectionEntry">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b7c5-8478-fc5e-c736" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="3e1f-487f-71c6-f8ce" name="Two Hellstorm bombs (heavy load)" hidden="false" collective="false" import="true" targetId="91e4-ec7b-a484-5496" type="selectionEntry">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7c07-764e-7fda-6928" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+            <selectionEntry id="40e7-0d8c-22ef-3089" name="Marauder Destroyer" hidden="false" collective="false" import="true" type="upgrade" publicationId="996c-49f2-13a7-edd7" page="240">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="471a-1e24-17da-81d1" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="8118-fa66-68d6-27cf" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
-            </entryLink>
-          </entryLinks>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <entryLinks>
+                <entryLink id="2c09-045b-be42-8404" name="Twin-linked Autocannons" hidden="false" collective="false" import="true" targetId="8fcf-4b85-af15-6152" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="3" field="selections" scope="parent" shared="false" id="df78-5161-7092-fc9b" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="17f5-30a8-7e29-d9d7" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="29a9-de5b-830f-b29a" name="Twin-linked Heavy Bolter" hidden="false" collective="false" import="true" targetId="30ce-9185-53ed-c63e" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5dc5-a993-d273-93e4" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b16a-a528-15d5-11a3" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="bdd7-be2a-6acc-9443" name="Twin-linked Assault Cannon" hidden="false" collective="false" import="true" targetId="35b0-ec43-cd64-1ba7" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b1d9-233f-4ffb-e962" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f9eb-c99b-ad6a-2a18" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="eb56-43b7-c07d-0d8e" name="Bomb load" hidden="false" collective="false" import="true" targetId="4da0-6c7e-5e2e-e08f" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="9a8c-c7dd-33da-5c0f" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6c50-d5e4-4d63-d812" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="b493-64e0-2dce-29c4" name="Missiles" hidden="false" collective="false" import="true">
+                  <entryLinks>
+                    <entryLink id="552d-829a-b3ca-1243" name="Hellstrike Missile" hidden="false" collective="false" import="true" targetId="406b-3751-f328-113e" type="selectionEntry">
+                      <constraints>
+                        <constraint type="max" value="8" field="selections" scope="parent" shared="false" id="715e-7b38-6290-7036" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="2cd1-ca70-de64-0464" name="Aircraft equipment" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="1947-f164-87c9-bdfa" name="Aircraft equipment" hidden="false" collective="false" import="true">
           <entryLinks>
-            <entryLink id="6c91-88bd-2e4f-e92d" name="Armoured Cockpit" hidden="false" collective="false" import="true" targetId="0c4f-3062-47fb-25f7" type="selectionEntry">
+            <entryLink id="23c3-5857-20e3-1486" name="Armoured Cockpit" hidden="false" collective="false" import="true" targetId="0c4f-3062-47fb-25f7" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="427e-80a1-f4cf-5f61" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="60cc-105e-dc0b-d6cb" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
               </costs>
             </entryLink>
-            <entryLink id="101b-00ab-b113-bee7" name="Flare or Chaff Launcher" hidden="false" collective="false" import="true" targetId="fe64-411f-aaba-d73f" type="selectionEntry">
+            <entryLink id="91fa-4a10-fbd4-7bf8" name="Flare or Chaff Launcher" hidden="false" collective="false" import="true" targetId="fe64-411f-aaba-d73f" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1411-94ea-d590-503b" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="2d82-dd8b-fca4-2998" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
               </costs>
             </entryLink>
-            <entryLink id="ccf3-0c9f-09ff-a4eb" name="Distinctive Paint Scheme" hidden="false" collective="false" import="true" targetId="aa4e-6a4d-2a6e-aac5" type="selectionEntry">
+            <entryLink id="0df9-9b92-a5a6-42ad" name="Distinctive Paint Scheme" hidden="false" collective="false" import="true" targetId="aa4e-6a4d-2a6e-aac5" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="739f-e443-c32d-2f20" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="367d-8984-8282-aaf0" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
               </costs>
             </entryLink>
-            <entryLink id="4e0f-0fa7-9ccb-6b11" name="Illum Flare" hidden="false" collective="false" import="true" targetId="accf-5db6-95bd-1a3a" type="selectionEntry">
+            <entryLink id="7476-b708-b901-33df" name="Illum Flare" hidden="false" collective="false" import="true" targetId="accf-5db6-95bd-1a3a" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b351-9b62-2368-5769" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="e20a-16fc-0e48-7a23" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
               </costs>
             </entryLink>
-            <entryLink id="6e27-cd1c-09a5-ff3b" name="Infrared Targetting" hidden="false" collective="false" import="true" targetId="97f2-905f-35be-2a74" type="selectionEntry">
+            <entryLink id="dfc5-72a4-98c4-ce0e" name="Infrared Targetting" hidden="false" collective="false" import="true" targetId="97f2-905f-35be-2a74" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="8898-9088-1c1c-f43b" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5de6-d193-2fec-1532" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
@@ -10932,6 +10995,16 @@ at 400).</readme>
       <infoLinks>
         <infoLink id="0a7d-1e6d-61e1-8a69" name="Destroyer" hidden="false" targetId="7e16-5365-5905-4ad1" type="rule"/>
         <infoLink id="7236-642d-d481-6be5" name="Primary Weapon" hidden="false" targetId="fa44-d448-227b-6f6b" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="35b0-ec43-cd64-1ba7" name="Twin-linked Assault Cannon" hidden="false" collective="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink id="b9d5-9efe-c968-0877" name="Twin-linked Assault Cannon" hidden="false" targetId="899c-a6c5-c4a7-4a80" type="profile"/>
+        <infoLink id="b435-f25e-5c22-62d5" name="Rending" hidden="false" targetId="5499-b5dd-b0f5-fb26" type="profile"/>
+        <infoLink id="52ef-9354-a193-e198" name="Twin-Linked" hidden="false" targetId="760e-3aca-a958-7cf6" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="0"/>
