@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="697a-e120-553e-d167" name="Death Korps of Krieg (UNCHECKED)" revision="1" battleScribeVersion="2.03" authorName="40kCONVERSION (generated from Army Builder AB40k5 v1.47 data, curated)" library="false" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
-  <readme>UNCHECKED DRAFT. Death Korps of Krieg Siege Regiment for Warhammer 40,000 5th edition
-(Forge World, Imperial Armour Volume Five), built from Army Builder's data for the list
-but not yet checked against Army Builder: points and options may be wrong. Known gaps:
-the Bombard's Trojan is costed at 0 pts and the Ordnance Battery's 3-gun limit is not
-enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</readme>
+<catalogue id="697a-e120-553e-d167" name="Death Korps of Krieg" revision="2" battleScribeVersion="2.03" authorName="40kCONVERSION (generated from Army Builder AB40k5 v1.47 data, curated)" library="false" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <readme>Death Korps of Krieg Siege Regiment for Warhammer 40,000 5th edition (Forge World, Imperial
+Armour Volume Five), built from Army Builder's data for the list and checked against Army
+Builder; where they differ the catalogue follows the book (nrgen/known_differences.yaml).
+The Bombard's Trojan costs 0 pts, as in Army Builder. The Super Heavy Detachment is taken
+in the list's own force.
+Known issue: the Marauder (shared with the Imperial Guard catalogue) has the Marauder
+Bomber's weapons but the Marauder Destroyer's cost (425 pts; Army Builder prices the Bomber
+at 400).</readme>
   <publications>
     <publication id="32b7-5614-299d-8131" name="Codex: Imperial Guard (5th edition)" shortName="C:IG" publisher="Games Workshop" publicationDate="2009"/>
     <publication id="1a45-0f2e-12bc-d2a1" name="Warhammer 40,000 rulebook (5th edition)" shortName="WH40K" publisher="Games Workshop" publicationDate="2008"/>
@@ -489,12 +492,12 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           <modifiers>
             <modifier type="decrement" field="f2b7-9c89-2c0e-5427" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="parent" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="7913-9b63-7657-5714" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="parent" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2121,6 +2124,18 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </entryLinks>
             </selectionEntry>
           </selectionEntries>
+          <modifiers>
+            <modifier type="decrement" field="1f49-9b19-336e-f966" value="2">
+              <repeats>
+                <repeat field="selections" scope="self" value="1" repeats="1" childId="a08f-8f84-203f-d524" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="decrement" field="d32d-9a89-a7ee-a0c1" value="2">
+              <repeats>
+                <repeat field="selections" scope="self" value="1" repeats="1" childId="a08f-8f84-203f-d524" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup id="b0ef-7f38-1b1f-8813" name="Mole Launcher Teams" hidden="false" collective="false" import="true">
           <constraints>
@@ -2144,7 +2159,7 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
                 </profile>
               </profiles>
               <costs>
-                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
               </costs>
               <entryLinks>
                 <entryLink id="6cd2-0db5-1e79-6279" name="Mole Launcher" hidden="false" collective="false" import="true" targetId="e2d7-b6f1-949b-14c9" type="selectionEntry">
@@ -2220,6 +2235,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
         <categoryLink id="5b56-8c5d-97ed-0926" name="Tank" hidden="false" targetId="5fee-77b8-5969-3906" primary="false"/>
         <categoryLink id="4122-5e5f-eeb6-17bb" name="Forgeworld" hidden="false" targetId="1d90-693c-460a-0301" primary="false"/>
       </categoryLinks>
+      <constraints>
+        <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="97b4-1a5a-bb74-adab" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+      </constraints>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="50"/>
       </costs>
@@ -2231,6 +2249,13 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
         </entryLink>
       </entryLinks>
+      <modifiers>
+        <modifier type="increment" field="97b4-1a5a-bb74-adab" value="1">
+          <repeats>
+            <repeat field="selections" scope="roster" value="1" repeats="1" childId="8380-ea02-8760-d2ed" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
     </selectionEntry>
     <selectionEntry id="3f48-b577-d266-536a" name="Death Rider Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="135">
       <infoLinks>
@@ -2863,6 +2888,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </constraints>
           <entryLinks>
             <entryLink id="2110-218e-2708-6dc4" name="Baneblade" hidden="false" collective="false" import="true" targetId="fa86-a497-fb19-4f77" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="e13b-c9b1-a252-2501" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="e13b-c9b1-a252-2501" value="0">
                   <conditionGroups>
@@ -2887,6 +2915,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="8dc4-1b8b-aeaf-fc88" name="Shadowsword" hidden="false" collective="false" import="true" targetId="06e6-fdc7-81fa-27f3" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="fe61-56ec-b3c6-9c17" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="fe61-56ec-b3c6-9c17" value="0">
                   <conditionGroups>
@@ -2911,6 +2942,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="ef4c-e802-c04f-772f" name="Stormsword" hidden="false" collective="false" import="true" targetId="c5ab-0866-b6e1-1740" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="8fed-0e32-5493-cf96" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="8fed-0e32-5493-cf96" value="0">
                   <conditionGroups>
@@ -2935,6 +2969,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="612f-8672-3e32-fd0d" name="Stormblade" hidden="false" collective="false" import="true" targetId="4161-234d-e89b-e496" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="5235-d2f9-de54-f06f" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="5235-d2f9-de54-f06f" value="0">
                   <conditionGroups>
@@ -2959,6 +2996,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="c4cb-bde5-f112-1483" name="Stormlord" hidden="false" collective="false" import="true" targetId="e039-60f1-e0aa-9c5d" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="9339-1df0-22bc-d4a6" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="9339-1df0-22bc-d4a6" value="0">
                   <conditionGroups>
@@ -2983,6 +3023,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="ac14-0819-7f15-8c7b" name="Hellhammer" hidden="false" collective="false" import="true" targetId="99eb-7471-d463-2970" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="53f4-769d-36f4-05b7" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="53f4-769d-36f4-05b7" value="0">
                   <conditionGroups>
@@ -3007,6 +3050,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="a330-404b-459c-4cca" name="Doomhammer" hidden="false" collective="false" import="true" targetId="2f61-b50c-f0cf-6abd" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="fa45-6523-b1c7-2177" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="fa45-6523-b1c7-2177" value="0">
                   <conditionGroups>
@@ -3031,6 +3077,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="8979-dc32-3bbd-8bb6" name="Banehammer" hidden="false" collective="false" import="true" targetId="7847-72bf-b54d-9fa3" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="af15-1e46-aa32-f4d6" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="af15-1e46-aa32-f4d6" value="0">
                   <conditionGroups>
@@ -3055,6 +3104,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="a231-51d8-4afc-5d37" name="Banesword" hidden="false" collective="false" import="true" targetId="10e4-39f2-630c-7560" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="5a6f-485c-ceb5-0ce7" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="5a6f-485c-ceb5-0ce7" value="0">
                   <conditionGroups>
@@ -3079,6 +3131,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="5568-7cd2-2b53-47ad" name="Macharius" hidden="false" collective="false" import="true" targetId="4bda-0141-5192-eab3" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="7c56-5b42-913b-0b50" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="7c56-5b42-913b-0b50" value="0">
                   <conditionGroups>
@@ -3109,6 +3164,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="52dc-be2e-c678-a45e" name="Macharius Vulcan" hidden="false" collective="false" import="true" targetId="5c9a-2b09-4b77-e76e" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="bc14-4cf5-4902-2d61" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="bc14-4cf5-4902-2d61" value="0">
                   <conditionGroups>
@@ -3139,6 +3197,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="e686-d047-4a13-04ee" name="Macharius Vanquisher" hidden="false" collective="false" import="true" targetId="3dfc-f8be-80c8-e5de" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="70c6-4299-dc1c-93d0" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="70c6-4299-dc1c-93d0" value="0">
                   <conditionGroups>
@@ -3169,6 +3230,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="b9a4-836c-737b-0a68" name="Gorgon Heavy Transporter" hidden="false" collective="false" import="true" targetId="d4c4-297e-973f-791e" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="fcc0-b7aa-c5ab-ca22" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="fcc0-b7aa-c5ab-ca22" value="0">
                   <conditionGroups>
@@ -3201,6 +3265,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="5860-6921-da59-9400" name="Malcador" hidden="false" collective="false" import="true" targetId="4e30-54a4-343a-f90d" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="676d-eeb2-41d6-0249" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="676d-eeb2-41d6-0249" value="0">
                   <conditionGroups>
@@ -3231,6 +3298,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="88e2-23ca-5589-9925" name="Malcador Annihilator" hidden="false" collective="false" import="true" targetId="8abf-379d-3ecc-5d63" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="6b68-2dc9-02c7-b9af" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="6b68-2dc9-02c7-b9af" value="0">
                   <conditionGroups>
@@ -3261,6 +3331,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="e3bb-2ed8-3655-f54d" name="Malcador Defender" hidden="false" collective="false" import="true" targetId="8d9b-6785-52fd-7d91" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="a997-0762-f784-a405" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="a997-0762-f784-a405" value="0">
                   <conditionGroups>
@@ -3291,6 +3364,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="a57e-9e26-0c31-3b52" name="Minotaur Artillery Tank" hidden="false" collective="false" import="true" targetId="abf4-2433-d1db-3f32" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="3ee4-ab4e-0f09-699c" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="3ee4-ab4e-0f09-699c" value="0">
                   <conditionGroups>
@@ -3323,6 +3399,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="c454-77c3-8722-8007" name="Valdor Tank Hunter" hidden="false" collective="false" import="true" targetId="ab24-b714-cc96-77e0" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="6e66-d20d-0fc2-3d0a" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="6e66-d20d-0fc2-3d0a" value="0">
                   <conditionGroups>
@@ -3355,6 +3434,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="2fd5-f4c9-026f-2ea1" name="Marauder Bomber" hidden="false" collective="false" import="true" targetId="6d31-379e-d8f4-e2b6" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="31d2-68c9-ecef-9029" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="31d2-68c9-ecef-9029" value="0">
                   <conditionGroups>
@@ -3387,6 +3469,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="52f4-0acb-c0b1-4d86" name="Warhound Titan" hidden="false" collective="false" import="true" targetId="1b1e-3a77-e6ce-5541" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="7c68-3d59-689d-8be3" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="7c68-3d59-689d-8be3" value="0">
                   <conditionGroups>
@@ -3419,6 +3504,9 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
               </modifiers>
             </entryLink>
             <entryLink id="9f9a-ac6e-596a-f9b6" name="Reaver Battle Titan" hidden="false" collective="false" import="true" targetId="c45f-d124-92a3-5206" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="37ee-e182-27c6-5e34" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
               <modifiers>
                 <modifier type="set" field="37ee-e182-27c6-5e34" value="0">
                   <conditionGroups>
@@ -6880,14 +6968,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="0"/>
       </costs>
-      <entryLinks>
-        <entryLink id="78fc-bd8f-f3b5-0bf2" name="Medusa Siege Gun" hidden="false" collective="false" import="true" targetId="6daa-af29-fbed-061e" type="selectionEntry">
-          <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="905d-251e-f5ba-529f" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="f125-3468-5fce-7dd3" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-          </constraints>
-        </entryLink>
-      </entryLinks>
       <selectionEntries>
         <selectionEntry id="d64b-f457-c7de-7e72" name="Siege Shells" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -6913,6 +6993,21 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </modifiers>
         </selectionEntry>
       </selectionEntries>
+      <entryLinks>
+        <entryLink id="78fc-bd8f-f3b5-0bf2" name="Medusa Siege Gun" hidden="false" collective="false" import="true" targetId="6daa-af29-fbed-061e" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="905d-251e-f5ba-529f" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="f125-3468-5fce-7dd3" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <modifiers>
+            <modifier type="decrement" field="f125-3468-5fce-7dd3" value="1">
+              <repeats>
+                <repeat field="selections" scope="4d9e-02e2-cbec-1dbe" value="1" repeats="1" childId="a1ab-9a4a-a897-885d" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
     </selectionEntry>
     <selectionEntry id="3069-4987-9167-fe3c" name="Heavy Mortar" hidden="false" collective="false" import="true" type="model" publicationId="65e0-a6a6-5ee5-81d4" page="135">
       <profiles>
