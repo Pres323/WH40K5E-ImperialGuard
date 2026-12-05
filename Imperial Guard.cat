@@ -1323,6 +1323,11 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="938c-3c63-454d-6c7d" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
           <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
             <modifier type="set" field="938c-3c63-454d-6c7d" value="0">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="parent" childId="1fb6-bf4f-f95b-e374" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
@@ -2543,6 +2548,11 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="674c-0c46-83c8-8d45" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
           <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
             <modifier type="set" field="674c-0c46-83c8-8d45" value="0">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="parent" childId="42c0-cf5d-027a-d6e4" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
@@ -3741,6 +3751,11 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
             <constraint type="max" value="5" field="selections" scope="parent" shared="false" id="aef9-1ac5-abb4-0644" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
           <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
             <modifier type="decrement" field="aef9-1ac5-abb4-0644" value="1">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" repeats="1" childId="a664-ece6-a968-4ef3" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
@@ -20242,6 +20257,11 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="affa-ec0c-8666-ee59" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
           <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
             <modifier type="set" field="affa-ec0c-8666-ee59" value="0">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="parent" childId="171d-53e3-c974-4750" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
@@ -21542,6 +21562,13 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="bfe5-b42e-6177-b9f4" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </entryLink>
       </entryLinks>
       <selectionEntries>
@@ -21641,6 +21668,13 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="e3f9-ca36-588d-2722" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </entryLink>
       </entryLinks>
       <selectionEntries>
@@ -21721,6 +21755,13 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="44f2-72b7-39a8-51de" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </entryLink>
       </entryLinks>
       <selectionEntries>
@@ -21801,6 +21842,13 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="e178-d55b-4d54-9bab" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </entryLink>
       </entryLinks>
       <selectionEntries>
@@ -21881,6 +21929,13 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7752-598c-af3b-66c4" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="484c-5d0e-ee6d-1ece" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </entryLink>
       </entryLinks>
       <selectionEntries>
