@@ -38,6 +38,43 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
     <categoryEntry id="976f-e8a5-4acd-155c" name="Skimmer" hidden="false"/>
     <categoryEntry id="3cc3-479b-8099-1cb5" name="Beasts and Cavalry" hidden="false"/>
   </categoryEntries>
+  <forceEntries>
+    <forceEntry id="2d25-f971-4f86-ef19" name="Death Korps Siege Regiment" hidden="false">
+      <categoryLinks>
+        <categoryLink id="33ea-5338-9480-2c35" name="HQ" hidden="false" targetId="ac8d-efba-1884-d3ad" primary="false">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b1f0-f4e2-6139-5ccc" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="7e60-ae5f-d8d0-a878" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="5f51-ee34-6638-07c7" name="Troops" hidden="false" targetId="default-category" primary="false">
+          <constraints>
+            <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="799f-2d6c-5000-24b8" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="6" field="selections" scope="parent" shared="false" id="8970-eae8-1e9f-7199" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="d95c-987e-71ed-a505" name="Elites" hidden="false" targetId="978c-e18f-8aeb-f4c1" primary="false">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="ed7d-a0f9-854d-095d" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="7e94-b70c-5fa7-7d98" name="Fast Attack" hidden="false" targetId="74fe-37c3-fbbf-849e" primary="false">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="49f9-4255-2ce2-2056" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="2a3f-743c-9c8d-c3bd" name="Heavy Support" hidden="false" targetId="9260-7d57-be5c-bd52" primary="false">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="6416-cfd1-23cc-f4fc" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="0dea-a97e-3b33-3fa5" name="Dedicated Transport" hidden="false" targetId="168b-a772-94f7-83f5" primary="false"/>
+        <categoryLink id="a5a7-d245-6e35-d0e7" name="Unique" hidden="false" targetId="1f0d-7d41-7ef9-ce4a" primary="false"/>
+        <categoryLink id="8409-ca2a-eb10-bfb3" name="Configuration" hidden="false" targetId="525f-0a42-3f5c-5613" primary="false"/>
+        <categoryLink id="97aa-5f78-5640-0309" name="Super-Heavy" hidden="false" targetId="5968-f35e-18fd-612b" primary="false"/>
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
   <selectionEntries>
     <selectionEntry id="2bdc-f9f1-3187-7398" name="Company Command Squad" hidden="false" collective="false" import="true" type="unit" publicationId="65e0-a6a6-5ee5-81d4" page="132">
       <infoLinks>
@@ -3416,13 +3453,6 @@ enforced. Super-heavy vehicles and titans are taken in the Apocalypse force.</re
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition type="atLeast" value="1" field="selections" scope="force" childId="7a0f-60e9-0b8f-41f9" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
