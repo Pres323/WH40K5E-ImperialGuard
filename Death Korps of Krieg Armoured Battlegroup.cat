@@ -8649,60 +8649,31 @@ taken in the list's own force.</readme>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="3c0e-0740-80c5-05f6" name="Sponson weapons: left" hidden="false" collective="false" import="true" defaultSelectionEntryId="0bcd-ffee-9a73-def4">
+        <selectionEntryGroup id="95f9-3134-3d98-bdbf" name="Sponsons (pair)" hidden="false" collective="false" import="true" defaultSelectionEntryId="454d-4e91-57eb-7006">
           <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="971e-4246-6be0-6d2c" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="17da-fa7e-430a-5cdb" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="78a6-2ff2-c02a-d3d1" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="13cd-7fa1-33ea-f5f9" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
           </constraints>
           <entryLinks>
-            <entryLink id="0bcd-ffee-9a73-def4" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="7ff6-e8d4-117a-74e3" type="selectionEntry">
+            <entryLink id="454d-4e91-57eb-7006" name="Two sponson Heavy Stubbers" hidden="false" collective="false" import="true" targetId="7ff6-e8d4-117a-74e3" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="e1c4-c12e-d81f-e0a8" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7f66-3246-c9d1-705f" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
             </entryLink>
-            <entryLink id="e987-9b50-8301-0dcc" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="fb07-725d-02c7-4911" type="selectionEntry">
+            <entryLink id="1183-fb7e-89fe-5639" name="Two sponson Heavy Bolters" hidden="false" collective="false" import="true" targetId="fb07-725d-02c7-4911" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="38d3-d7dc-d0bb-2935" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="9683-7cb4-777b-1f9a" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
-                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
               </costs>
             </entryLink>
-            <entryLink id="e6a6-b2b5-84f8-f3dd" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="2ef8-71f7-f76b-6d36" type="selectionEntry">
+            <entryLink id="dc7e-29ae-46fd-e28f" name="Two sponson Heavy Flamers" hidden="false" collective="false" import="true" targetId="2ef8-71f7-f76b-6d36" type="selectionEntry">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="53ef-7c9f-985f-a280" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a394-720a-d314-ced2" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
-                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="1c52-fb09-5cd9-e942" name="Sponson weapons: right" hidden="false" collective="false" import="true" defaultSelectionEntryId="b64b-5bb7-311a-02b4">
-          <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1b87-7007-70ab-b5da" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="fbb0-3544-c92a-092b" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="b64b-5bb7-311a-02b4" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="7ff6-e8d4-117a-74e3" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4149-5900-0177-50c1" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-              </constraints>
-            </entryLink>
-            <entryLink id="b4bd-f4dc-e2fd-42ed" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="fb07-725d-02c7-4911" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b1c5-8fda-252c-d846" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-              </constraints>
-              <costs>
-                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
-              </costs>
-            </entryLink>
-            <entryLink id="562a-cf6b-31ca-5549" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="2ef8-71f7-f76b-6d36" type="selectionEntry">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5fd3-8615-8d47-0d35" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-              </constraints>
-              <costs>
-                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
               </costs>
             </entryLink>
           </entryLinks>
