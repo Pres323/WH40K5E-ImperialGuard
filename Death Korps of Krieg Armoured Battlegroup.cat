@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="94ab-6595-c3e1-42b5" name="Death Korps of Krieg Armoured Battlegroup" revision="1" battleScribeVersion="2.03" authorName="40kCONVERSION (generated from Army Builder AB40k5 v1.47 data, curated)" library="false" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="94ab-6595-c3e1-42b5" name="Death Korps of Krieg Armoured Battlegroup" revision="2" battleScribeVersion="2.03" authorName="40kCONVERSION (generated from Army Builder AB40k5 v1.47 data, curated)" library="false" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <readme>Death Korps of Krieg Armoured Battlegroup for Warhammer 40,000 5th edition (Forge World,
 Imperial Armour Volume Seven), built from Army Builder's data for the list and checked
 against Army Builder; where they differ the catalogue follows the book
-(nrgen/known_differences.yaml): Leman Russ sponsons in pairs, the command squads' heavy
-weapons teams and transports, two Grenadier special weapons. The Super Heavy Detachment is
+(nrgen/known_differences.yaml): a tank squadron's camo netting at 20 points per tank, the
+command squads' heavy weapons teams and transports, two Grenadier special weapons. A
+Grenadier squad of five may take a Centaur (IA7 p. 130), which Army Builder lacks. The Krieg
+rules are IA7's versions (p. 128), not the Siege Regiment's. The Super Heavy Detachment is
 taken in the list's own force.</readme>
   <publications>
     <publication id="162f-bddd-d39a-be72" name="Codex: Imperial Guard (5th edition)" shortName="C:IG" publisher="Games Workshop" publicationDate="2009"/>
@@ -78,7 +80,7 @@ taken in the list's own force.</readme>
     </forceEntry>
   </forceEntries>
   <selectionEntries>
-    <selectionEntry id="0ed1-6fa1-1c0d-3be7" name="Company Command Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="120">
+    <selectionEntry id="0ed1-6fa1-1c0d-3be7" name="Company Command Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="127">
       <infoLinks>
         <infoLink id="78fd-8a8e-3f5c-ece6" name="Command Tank" hidden="false" targetId="3a60-1a38-1202-3742" type="rule"/>
       </infoLinks>
@@ -154,7 +156,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="0d2b-2da2-2c41-7235" name="Commissar Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="122">
+    <selectionEntry id="0d2b-2da2-2c41-7235" name="Commissar Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="128">
       <infoLinks>
         <infoLink id="cb19-a56b-a761-7cf5" name="Commissar Tank" hidden="false" targetId="3318-10ac-c82b-3959" type="rule"/>
       </infoLinks>
@@ -342,11 +344,12 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="a4dd-5346-072f-193c" name="Infantry Company Command Squad" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="120">
+    <selectionEntry id="a4dd-5346-072f-193c" name="Infantry Company Command Squad" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="127">
       <infoLinks>
-        <infoLink id="7765-4066-5751-24ea" name="Iron Discipline" hidden="false" targetId="8249-d153-a24e-c7b3" type="rule"/>
-        <infoLink id="4679-a661-feb8-713b" name="Hardened Fighters" hidden="false" targetId="2faa-fb85-47f1-3bf3" type="rule"/>
-        <infoLink id="6d5e-7520-288f-d674" name="Die Hards" hidden="false" targetId="a8cd-63a8-b0e9-4999" type="rule"/>
+        <infoLink id="5601-9641-4338-5d54" name="Iron Discipline (Armoured Battlegroup)" hidden="false" targetId="32e6-1f6b-31cb-bee3" type="rule"/>
+        <infoLink id="bc3c-b6ed-0e6e-5891" name="Orders (Death Korps)" hidden="false" targetId="00f6-af5a-ea08-4e6f" type="rule"/>
+        <infoLink id="af76-0cfa-1d5c-9f54" name="Hardened Fighters (Armoured Battlegroup)" hidden="false" targetId="c2bb-a7e7-174e-f64d" type="rule"/>
+        <infoLink id="50de-3f84-3032-904c" name="Die Hards (Armoured Battlegroup)" hidden="false" targetId="6404-f6c1-94e6-1169" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="3505-8e6c-718f-9640" name="HQ" hidden="false" targetId="ac8d-efba-1884-d3ad" primary="true"/>
@@ -698,7 +701,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="765a-2f54-7ad3-d6dd" name="Squadron Command Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="121">
+    <selectionEntry id="765a-2f54-7ad3-d6dd" name="Squadron Command Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="129">
       <infoLinks>
         <infoLink id="2aea-5a6f-887e-c721" name="Squadron Command Tank" hidden="false" targetId="6146-6b14-eeec-3447" type="rule"/>
       </infoLinks>
@@ -766,11 +769,12 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="003c-b21e-254e-345c" name="Grenadier Squad" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="123">
+    <selectionEntry id="003c-b21e-254e-345c" name="Grenadier Squad" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="130">
       <infoLinks>
-        <infoLink id="401b-da9d-22ef-abc0" name="Iron Discipline" hidden="false" targetId="8249-d153-a24e-c7b3" type="rule"/>
-        <infoLink id="7364-75fa-7a79-375d" name="Hardened Fighters" hidden="false" targetId="2faa-fb85-47f1-3bf3" type="rule"/>
-        <infoLink id="d0aa-281d-80ba-a0d1" name="Die Hards" hidden="false" targetId="a8cd-63a8-b0e9-4999" type="rule"/>
+        <infoLink id="283e-a851-b5ba-b5b7" name="Iron Discipline (Armoured Battlegroup)" hidden="false" targetId="32e6-1f6b-31cb-bee3" type="rule"/>
+        <infoLink id="fa3d-530e-305d-11a4" name="Orders (Death Korps)" hidden="false" targetId="00f6-af5a-ea08-4e6f" type="rule"/>
+        <infoLink id="1e15-6b4e-15fc-98b0" name="Hardened Fighters (Armoured Battlegroup)" hidden="false" targetId="c2bb-a7e7-174e-f64d" type="rule"/>
+        <infoLink id="ede8-a190-9381-3212" name="Die Hards (Armoured Battlegroup)" hidden="false" targetId="6404-f6c1-94e6-1169" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="9d0e-7b15-dce1-5eb2" name="Elites" hidden="false" targetId="978c-e18f-8aeb-f4c1" primary="true"/>
@@ -1275,12 +1279,27 @@ taken in the list's own force.</readme>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="cd0e-a64a-2c76-5ae4" name="Centaur (dedicated transport)" hidden="false" collective="false" import="true" targetId="ab16-c8c9-b3dc-6ff8" type="selectionEntry">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6f4c-7996-63d6-27d5" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <modifiers>
+            <modifier type="set" field="6f4c-7996-63d6-27d5" value="0">
+              <conditions>
+                <condition type="greaterThan" value="4" field="selections" scope="parent" childId="2db8-82c7-b1a1-4dcd" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
     </selectionEntry>
     <selectionEntry id="d84a-3fa5-230e-b497" name="Infantry Platoon Command Squad" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="129">
       <infoLinks>
-        <infoLink id="e9c6-ee3c-44c4-797b" name="Iron Discipline" hidden="false" targetId="8249-d153-a24e-c7b3" type="rule"/>
-        <infoLink id="a4e0-edb7-df99-3eed" name="Hardened Fighters" hidden="false" targetId="2faa-fb85-47f1-3bf3" type="rule"/>
-        <infoLink id="63db-aa26-e263-f5be" name="Die Hards" hidden="false" targetId="a8cd-63a8-b0e9-4999" type="rule"/>
+        <infoLink id="5f76-36f3-2c47-d844" name="Iron Discipline (Armoured Battlegroup)" hidden="false" targetId="32e6-1f6b-31cb-bee3" type="rule"/>
+        <infoLink id="06e4-04e2-e2e6-c5c6" name="Orders (Death Korps)" hidden="false" targetId="00f6-af5a-ea08-4e6f" type="rule"/>
+        <infoLink id="c0d2-e551-34f3-f051" name="Hardened Fighters (Armoured Battlegroup)" hidden="false" targetId="c2bb-a7e7-174e-f64d" type="rule"/>
+        <infoLink id="bce1-6a71-0b49-359a" name="Die Hards (Armoured Battlegroup)" hidden="false" targetId="6404-f6c1-94e6-1169" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="4cca-45a9-1359-6a20" name="Elites" hidden="false" targetId="978c-e18f-8aeb-f4c1" primary="true"/>
@@ -1674,7 +1693,7 @@ taken in the list's own force.</readme>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="95af-a49a-f385-9ce4" name="Hellhound" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="131">
+    <selectionEntry id="95af-a49a-f385-9ce4" name="Hellhound" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="133">
       <profiles>
         <profile id="783b-ca8c-24ec-6e82" name="Hellhound" hidden="false" typeId="0092-3322-1b28-b657" typeName="Vehicle">
           <characteristics>
@@ -1805,11 +1824,12 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="da79-7ee1-19bc-de9a" name="Death Rider Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="131">
+    <selectionEntry id="da79-7ee1-19bc-de9a" name="Death Rider Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="133">
       <infoLinks>
-        <infoLink id="49cc-c598-d4e1-fe9f" name="Iron Discipline" hidden="false" targetId="8249-d153-a24e-c7b3" type="rule"/>
-        <infoLink id="adce-5e3d-147f-3eff" name="Hardened Fighters" hidden="false" targetId="2faa-fb85-47f1-3bf3" type="rule"/>
-        <infoLink id="05ef-b95c-367a-49c1" name="Die Hards" hidden="false" targetId="a8cd-63a8-b0e9-4999" type="rule"/>
+        <infoLink id="bedf-5190-ac91-51c1" name="Iron Discipline (Armoured Battlegroup)" hidden="false" targetId="32e6-1f6b-31cb-bee3" type="rule"/>
+        <infoLink id="e85c-8301-3402-3070" name="Orders (Death Korps)" hidden="false" targetId="00f6-af5a-ea08-4e6f" type="rule"/>
+        <infoLink id="8a15-dfc6-521a-de37" name="Hardened Fighters (Armoured Battlegroup)" hidden="false" targetId="c2bb-a7e7-174e-f64d" type="rule"/>
+        <infoLink id="adca-d60e-a592-6008" name="Die Hards (Armoured Battlegroup)" hidden="false" targetId="6404-f6c1-94e6-1169" type="rule"/>
         <infoLink id="8cad-ffbe-15a6-812e" name="Death Rider Mount" hidden="false" targetId="420f-cdd7-050d-6cce" type="rule"/>
       </infoLinks>
       <categoryLinks>
@@ -2031,7 +2051,7 @@ taken in the list's own force.</readme>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="ee29-6518-a3d8-60c4" name="Tank Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="125">
+    <selectionEntry id="ee29-6518-a3d8-60c4" name="Tank Squadron" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="132">
       <categoryLinks>
         <categoryLink id="9bc6-7405-608a-eaca" name="Troops" hidden="false" targetId="default-category" primary="true"/>
         <categoryLink id="0ca8-ad83-936d-0757" name="Tank" hidden="false" targetId="243a-cf93-4850-787a" primary="false"/>
@@ -2287,7 +2307,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="925a-a55e-acad-9629" name="Hydra Anti-aircraft Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="133">
+    <selectionEntry id="925a-a55e-acad-9629" name="Hydra Anti-aircraft Tank" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="135">
       <profiles>
         <profile id="e85d-9432-4c7b-470f" name="Hydra Anti-aircraft Tank" hidden="false" typeId="0092-3322-1b28-b657" typeName="Vehicle">
           <characteristics>
@@ -2622,7 +2642,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="8bae-7e0e-3599-0c43" name="Imperial Navy Air Support" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="135">
+    <selectionEntry id="8bae-7e0e-3599-0c43" name="Imperial Navy Air Support" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="136">
       <categoryLinks>
         <categoryLink id="6b22-5dcf-df21-ba88" name="Heavy Support" hidden="false" targetId="9260-7d57-be5c-bd52" primary="true"/>
       </categoryLinks>
@@ -2650,7 +2670,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="3aaa-bf3c-ed9e-204c" name="Super Heavy Detachment" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="137">
+    <selectionEntry id="3aaa-bf3c-ed9e-204c" name="Super Heavy Detachment" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="135">
       <categoryLinks>
         <categoryLink id="bc60-ece8-5c20-a508" name="Super-Heavy" hidden="false" targetId="5968-f35e-18fd-612b" primary="true"/>
         <categoryLink id="899d-45ea-9fba-a6f8" name="Forgeworld" hidden="false" targetId="1d90-693c-460a-0301" primary="false"/>
@@ -4686,7 +4706,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="e168-912d-eff1-7fe0" name="Company Commander" hidden="false" collective="false" import="true" type="model" publicationId="ce09-5af1-d085-47ec" page="120">
+    <selectionEntry id="e168-912d-eff1-7fe0" name="Company Commander" hidden="false" collective="false" import="true" type="model" publicationId="ce09-5af1-d085-47ec" page="127">
       <profiles>
         <profile id="0644-5467-b33e-0ea3" name="Company Commander" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
           <characteristics>
@@ -4897,6 +4917,94 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
+    <selectionEntry id="ab16-c8c9-b3dc-6ff8" name="Centaur" hidden="false" collective="false" import="true" type="model" publicationId="ce09-5af1-d085-47ec" page="131">
+      <profiles>
+        <profile id="8965-4faa-565f-2cd4" name="Centaur" hidden="false" typeId="0092-3322-1b28-b657" typeName="Vehicle">
+          <characteristics>
+            <characteristic name="BS" typeId="b539-c71b-9239-8da0">3</characteristic>
+            <characteristic name="F" typeId="84f1-6495-b3c8-6025">11</characteristic>
+            <characteristic name="S" typeId="38b6-8429-f0fd-11cb">10</characteristic>
+            <characteristic name="R" typeId="10a0-8c50-f9d5-466b">10</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="38cf-ea24-e823-e8f6" name="Centaur" hidden="false" typeId="9a37-e4d2-11fe-9e81" typeName="Transport">
+          <characteristics>
+            <characteristic name="Capacity" typeId="7cdf-4c80-a83d-200c">5 models</characteristic>
+            <characteristic name="Access Points" typeId="6e42-3bd5-70a6-724f">-</characteristic>
+            <characteristic name="Fire Points" typeId="aa94-ae0c-98e7-5923">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="e07d-6f31-51e0-e244" name="Artillery Tractor" hidden="false" targetId="cb21-bf55-ea4a-cfdc" type="rule"/>
+        <infoLink id="462f-01f0-341e-37bc" name="Hull Weapon Mount" hidden="false" targetId="a440-faf2-8aae-a4be" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="acfb-b07f-5690-dc7c" name="Tank" hidden="false" targetId="243a-cf93-4850-787a" primary="false"/>
+        <categoryLink id="2791-2f88-fa70-a12f" name="Open-Topped" hidden="false" targetId="62c6-a1c8-93ee-dc02" primary="false"/>
+        <categoryLink id="baa5-b321-0766-8928" name="Transport" hidden="false" targetId="4f4b-9d23-2d49-8783" primary="false"/>
+        <categoryLink id="2be0-c268-8d1c-cff1" name="Forgeworld" hidden="false" targetId="1d90-693c-460a-0301" primary="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="60"/>
+      </costs>
+      <entryLinks>
+        <entryLink id="529b-ab78-83eb-bb31" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="7ff6-e8d4-117a-74e3" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5b75-54d3-7b84-5def" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4f2e-4149-b7fa-1d15" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink id="24e2-8a5e-5760-7f15" name="Searchlight" hidden="false" collective="false" import="true" targetId="caaa-ad28-d5b7-7803" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ee67-a23a-7bc5-f8cf" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a3c1-f4d4-1612-b0cc" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink id="020b-5c4b-1d63-23e3" name="Smoke Launchers" hidden="false" collective="false" import="true" targetId="6367-ab97-88f5-9b68" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="42b1-d79a-1c31-4f30" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="e680-268b-9794-1f2b" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink id="7880-2128-adf6-1c10" name="Extra Armour" hidden="false" collective="false" import="true" targetId="5df4-c589-aad6-1583" type="selectionEntry">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="28a7-c3db-4559-1843" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a0c4-548e-23ba-f36f" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="a6de-9f03-2293-9863" name="Vehicle upgrades" hidden="false" collective="false" import="true">
+          <entryLinks>
+            <entryLink id="7ab1-fea5-419e-a43d" name="Hunter-killer Missile" hidden="false" collective="false" import="true" targetId="2eb1-d6a8-0d22-d7ac" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="abed-f64b-92fe-4a9a" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+            </entryLink>
+            <entryLink id="6984-8963-79c0-dcec" name="Dozer Blade" hidden="false" collective="false" import="true" targetId="015b-f73d-9d8c-21a1" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="43e4-c8f5-5daf-941d" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+            </entryLink>
+            <entryLink id="a0b2-8812-ed3c-5a1d" name="Camo Netting" hidden="false" collective="false" import="true" targetId="2165-b3b8-6f85-161d" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d7f3-c90c-d13b-cd52" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
     <selectionEntry id="5842-61ca-2206-14a2" name="Platoon Commander" hidden="false" collective="false" import="true" type="model" publicationId="ce09-5af1-d085-47ec" page="129">
       <profiles>
         <profile id="148e-f67d-4472-a6a7" name="Platoon Commander" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
@@ -5000,7 +5108,7 @@ taken in the list's own force.</readme>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry id="af19-e786-e658-1abd" name="Gorgon Heavy Assault Transport" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="124">
+    <selectionEntry id="af19-e786-e658-1abd" name="Gorgon Heavy Assault Transport" hidden="false" collective="false" import="true" type="unit" publicationId="ce09-5af1-d085-47ec" page="131">
       <profiles>
         <profile id="a08a-571d-d0d2-1b9f" name="Gorgon Heavy Assault Transport" hidden="false" typeId="4f6f-b40f-36fb-7ece" typeName="Super-Heavy Vehicle">
           <characteristics>
@@ -5097,9 +5205,10 @@ taken in the list's own force.</readme>
     </selectionEntry>
     <selectionEntry id="655e-8d35-8a3b-9f87" name="Infantry Squad" hidden="false" collective="false" import="true" type="unit" publicationId="c9c4-3656-f5c3-0c65" page="136">
       <infoLinks>
-        <infoLink id="6705-8061-0a16-40ee" name="Iron Discipline" hidden="false" targetId="8249-d153-a24e-c7b3" type="rule"/>
-        <infoLink id="bdb7-063d-dfd7-e114" name="Hardened Fighters" hidden="false" targetId="2faa-fb85-47f1-3bf3" type="rule"/>
-        <infoLink id="c785-0183-e80b-b53a" name="Die Hards" hidden="false" targetId="a8cd-63a8-b0e9-4999" type="rule"/>
+        <infoLink id="bb01-c32d-f8bd-5ef3" name="Iron Discipline (Armoured Battlegroup)" hidden="false" targetId="32e6-1f6b-31cb-bee3" type="rule"/>
+        <infoLink id="a726-53cd-9bb4-e505" name="Orders (Death Korps)" hidden="false" targetId="00f6-af5a-ea08-4e6f" type="rule"/>
+        <infoLink id="96b2-fc70-3a28-9693" name="Hardened Fighters (Armoured Battlegroup)" hidden="false" targetId="c2bb-a7e7-174e-f64d" type="rule"/>
+        <infoLink id="4b03-9dba-7762-6391" name="Die Hards (Armoured Battlegroup)" hidden="false" targetId="6404-f6c1-94e6-1169" type="rule"/>
         <infoLink id="34e2-e76a-9302-9eea" name="Combined Squad" hidden="false" targetId="b983-38e3-5b85-0839" type="rule"/>
       </infoLinks>
       <categoryLinks>
@@ -5476,9 +5585,10 @@ taken in the list's own force.</readme>
             </profile>
           </profiles>
           <infoLinks>
-            <infoLink id="27d7-e601-8add-423a" name="Iron Discipline" hidden="false" targetId="8249-d153-a24e-c7b3" type="rule"/>
-            <infoLink id="d9b7-d874-e823-96a9" name="Hardened Fighters" hidden="false" targetId="2faa-fb85-47f1-3bf3" type="rule"/>
-            <infoLink id="b6fa-e134-b020-9c9b" name="Die Hards" hidden="false" targetId="a8cd-63a8-b0e9-4999" type="rule"/>
+            <infoLink id="670e-b6bc-0786-2798" name="Iron Discipline (Armoured Battlegroup)" hidden="false" targetId="32e6-1f6b-31cb-bee3" type="rule"/>
+            <infoLink id="cf7a-55be-c199-477d" name="Orders (Death Korps)" hidden="false" targetId="00f6-af5a-ea08-4e6f" type="rule"/>
+            <infoLink id="c634-40c2-ffae-069c" name="Hardened Fighters (Armoured Battlegroup)" hidden="false" targetId="c2bb-a7e7-174e-f64d" type="rule"/>
+            <infoLink id="005a-542e-fcab-8bc0" name="Die Hards (Armoured Battlegroup)" hidden="false" targetId="6404-f6c1-94e6-1169" type="rule"/>
           </infoLinks>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="2ee0-988a-788d-74d0" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
@@ -11624,10 +11734,10 @@ taken in the list's own force.</readme>
       <description>Infantry squads may combine during deployment (see C:IG, pg. 37).</description>
     </rule>
     <rule id="3a60-1a38-1202-3742" name="Command Tank" hidden="false">
-      <description>While it is mobile, the Company Command Tank and friendly tanks near it ignore Crew Shaken results, and it may spot for an Artillery Strike (see IA7, pg. 120).</description>
+      <description>While it is mobile, the Company Command Tank and friendly tanks near it ignore Crew Shaken results, and it may spot for an Artillery Strike (see IA7, pg. 127).</description>
     </rule>
     <rule id="3318-10ac-c82b-3959" name="Commissar Tank" hidden="false">
-      <description>Nearby Imperial Guard units use the Commissar's high Leadership (see IA7, pg. 122).</description>
+      <description>Nearby Imperial Guard units use the Commissar's high Leadership (see IA7, pg. 128).</description>
     </rule>
     <rule id="420f-cdd7-050d-6cce" name="Death Rider Mount" hidden="false">
       <description>The rider may re-roll Difficult Terrain tests (see IA5, pg. 133).</description>
@@ -11635,8 +11745,8 @@ taken in the list's own force.</readme>
     <rule id="8bf9-ac83-a011-9ec2" name="Demo-charge" hidden="false">
       <description>Demolition Charge marker does not scatter and always attacks at full strength.</description>
     </rule>
-    <rule id="a8cd-63a8-b0e9-4999" name="Die Hards" hidden="false">
-      <description>The squad takes no Morale penalty for being outnumbered in close combat (see IA5, pg. 133).</description>
+    <rule id="6404-f6c1-94e6-1169" name="Die Hards (Armoured Battlegroup)" hidden="false">
+      <description>Morale tests after an assault take no negative modifiers and use the unit's normal Leadership (see IA7, pg. 128).</description>
     </rule>
     <rule id="b2b8-eeb6-5ec2-71f6" name="Engine Damage" hidden="false">
       <description>If a drive damage is suffered, roll a D6. On a roll of 5+, it is immobilized rather than moving at half speed.</description>
@@ -11644,14 +11754,14 @@ taken in the list's own force.</readme>
     <rule id="7a32-9518-672d-f177" name="Explosive" hidden="false">
       <description>Any glancing or penetrating hit destroys the Cyclops; if that hit was rolled as a 6 to hit, its charge detonates (see IA5, pg. 140).</description>
     </rule>
-    <rule id="2faa-fb85-47f1-3bf3" name="Hardened Fighters" hidden="false">
-      <description>Weapon Skill +1 (Sentinels gain +1 Attack instead) (see IA5, pg. 133).</description>
+    <rule id="c2bb-a7e7-174e-f64d" name="Hardened Fighters (Armoured Battlegroup)" hidden="false">
+      <description>Death Korps soldiers have +1 Weapon Skill (see IA7, pg. 128).</description>
     </rule>
     <rule id="a440-faf2-8aae-a4be" name="Hull Weapon Mount" hidden="false">
       <description>A passenger may mount a heavy/special weapon.</description>
     </rule>
-    <rule id="8249-d153-a24e-c7b3" name="Iron Discipline" hidden="false">
-      <description>Under half strength the squad suffers no Leadership penalty and may still regroup (see IA5, pg. 133).</description>
+    <rule id="32e6-1f6b-31cb-bee3" name="Iron Discipline (Armoured Battlegroup)" hidden="false">
+      <description>A falling-back unit with a model within 6" of a Krieg officer of any rank may regroup even when below half strength (see IA7, pg. 128).</description>
     </rule>
     <rule id="b608-0e53-ca85-9b61" name="Junior Officer" hidden="false">
       <description>The Junior Officer may issue 1 order per turn with a 6" command radius: First Rank, FIRE! Second Rank, FIRE!, Incoming! and Move! Move! Move! (see C:IG, pg. 36).</description>
@@ -11667,6 +11777,9 @@ taken in the list's own force.</readme>
     </rule>
     <rule id="aa9e-67ed-081d-a290" name="Operator" hidden="false">
       <description>The Cyclops must stay within 48" of the Operating Guardsman or do nothing. The Cyclops does nothing if the guardsman is killed.</description>
+    </rule>
+    <rule id="00f6-af5a-ea08-4e6f" name="Orders (Death Korps)" hidden="false">
+      <description>Death Korps squads may be given orders as in the Imperial Guard codex (see IA7, pg. 128).</description>
     </rule>
     <rule id="a144-4749-3646-122d" name="Reactor Meltdown" hidden="false">
       <description>(See Apoc, pg. 125).</description>
@@ -11687,7 +11800,7 @@ taken in the list's own force.</readme>
       <description>May fire for two turns then miss one.</description>
     </rule>
     <rule id="6146-6b14-eeec-3447" name="Squadron Command Tank" hidden="false">
-      <description>Leads a tank squadron; crewed by a Lieutenant and a veteran crew (see IA7, pg. 121).</description>
+      <description>Leads a tank squadron; crewed by a Lieutenant and a veteran crew (see IA7, pg. 129).</description>
     </rule>
     <rule id="5d0d-15b4-ae0c-4cec" name="Summary Execution" hidden="false">
       <description>If Morale if failed, remove the highest Ld model, other than the Commissar, and re-roll (see C: IG, pg. 32).</description>

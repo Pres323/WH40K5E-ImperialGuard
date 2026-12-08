@@ -11451,10 +11451,10 @@ against Army Builder; where they differ the catalogue follows the book
       <description>See IA1, pg. 212 (Schfeer) and pg. 214 (Grizmund).</description>
     </rule>
     <rule id="1d4f-2e13-bd6a-00ad" name="Command Tank" hidden="false">
-      <description>While it is mobile, the Company Command Tank and friendly tanks near it ignore Crew Shaken results, and it may spot for an Artillery Strike (see IA7, pg. 120).</description>
+      <description>While it is mobile, the Company Command Tank and friendly tanks near it ignore Crew Shaken results, and it may spot for an Artillery Strike (see IA7, pg. 127).</description>
     </rule>
     <rule id="fbc5-c199-48b1-13aa" name="Commissar Tank" hidden="false">
-      <description>Nearby Imperial Guard units use the Commissar's high Leadership (see IA7, pg. 122).</description>
+      <description>Nearby Imperial Guard units use the Commissar's high Leadership (see IA7, pg. 128).</description>
     </rule>
     <rule id="a448-bcad-258e-e42e" name="Disciplined Crew" hidden="false">
       <description>Ignore first Crew Stunned result in game (p257 IA Vol 1)</description>
@@ -11514,7 +11514,7 @@ against Army Builder; where they differ the catalogue follows the book
       <description>Before deployment select one of the following Doctrines for the unit: Airborne Assault, Behind Enemy Lines or Reconnaissance.</description>
     </rule>
     <rule id="9b43-4969-ccf7-0e57" name="Squadron Command Tank" hidden="false">
-      <description>Leads a tank squadron; crewed by a Lieutenant and a veteran crew (see IA7, pg. 121).</description>
+      <description>Leads a tank squadron; crewed by a Lieutenant and a veteran crew (see IA7, pg. 129).</description>
     </rule>
     <rule id="1258-f71e-4e25-3e03" name="Veteran Commander" hidden="false">
       <description>Reroll any one D6 per game (p257 IA Vol 1)</description>
