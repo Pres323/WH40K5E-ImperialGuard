@@ -2137,6 +2137,43 @@ inside Apocalypse formations are not included.</readme>
               </costs>
             </entryLink>
           </entryLinks>
+          <modifiers>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="75b2-1c2d-c607-9af5" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="3a53-d221-ba78-86b2" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="9cf0-cba3-1484-c53a" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="a712-528e-9bdc-d176" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="9c67-958c-0ee5-d40e" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="cc58-50ce-e7f7-b11e" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="107a-077e-3585-54b5" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="84e8-2600-0730-9068" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup id="a93b-83ac-5115-f1ad" name="Weapon swaps (up to four)" hidden="false" collective="false" import="true">
           <constraints>
@@ -2240,6 +2277,53 @@ inside Apocalypse formations are not included.</readme>
               </costs>
             </entryLink>
           </entryLinks>
+          <modifiers>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="a5ad-56a3-387e-2949" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="1981-7a66-deea-8128" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="1e6d-7aca-61d6-5768" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="524a-f3f0-fe20-3b38" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="ea10-ca91-6754-915f" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="7ed4-69ad-a171-4358" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="4b56-5979-0475-d66a" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="2f5c-b899-68cc-dfe0" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="decrement" field="6723-2c25-4a0d-3a50" value="1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="2d20-af9f-242e-8f91" childId="91f9-2c0b-5c2c-8c8b" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup id="6eef-e7dc-0d44-914f" name="Dedicated transport" hidden="false" collective="false" import="true">
           <constraints>
@@ -2576,15 +2660,48 @@ inside Apocalypse formations are not included.</readme>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
               </costs>
             </entryLink>
-            <entryLink id="2c4b-4d16-bf8f-08bc" name="Second Dreadnought close combat weapon" hidden="false" collective="false" import="true" targetId="4a3d-8de5-f647-3d3b" type="selectionEntry">
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry id="c7d3-b972-4a4d-4f97" name="Second Dreadnought close combat weapon" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="915d-3a7f-bb9b-d688" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="419a-5056-f1c9-1179" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </constraints>
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
               </costs>
-            </entryLink>
-          </entryLinks>
+              <entryLinks>
+                <entryLink id="d0f2-dfac-037a-c06e" name="Dreadnought Close Combat Weapon" hidden="false" collective="false" import="true" targetId="4a3d-8de5-f647-3d3b" type="selectionEntry">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="159e-63e8-f109-2215" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5eb5-639b-36be-5c6c" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="342c-8b2b-7802-0b4a" name="Built-in weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="22ab-4f7c-04db-4018">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f2ba-bff0-976f-4fdd" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="98a8-1de1-72eb-1fec" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="22ab-4f7c-04db-4018" name="Twin-linked Bolter" hidden="false" collective="false" import="true" targetId="3baf-4ac2-4f3c-ede1" type="selectionEntry">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b33b-7e48-abcc-f729" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="e0e6-e11c-1e1e-5921" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="b2bf-01c0-c72b-c077" type="selectionEntry">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="62a5-66d7-44b3-c4df" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="3098-c39d-cfe5-3f1c" name="Close combat arm" hidden="false" collective="false" import="true" defaultSelectionEntryId="bf2c-7ee3-427c-786c">
           <constraints>
@@ -2645,7 +2762,7 @@ inside Apocalypse formations are not included.</readme>
               <modifiers>
                 <modifier type="set" field="dc66-23b4-cb21-cb7a" value="0">
                   <conditions>
-                    <condition type="atLeast" value="1" field="selections" scope="parent" childId="2b93-b2a2-a838-a302" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                    <condition type="atLeast" value="2" field="selections" scope="parent" childId="2b93-b2a2-a838-a302" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
                   </conditions>
                 </modifier>
               </modifiers>
@@ -4850,6 +4967,33 @@ inside Apocalypse formations are not included.</readme>
               </costs>
             </entryLink>
           </entryLinks>
+          <modifiers>
+            <modifier type="set" field="646f-8fca-3acd-9afa" value="0">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="3bdf-c8cf-70e2-e709" childId="a5ad-56a3-387e-2949" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="646f-8fca-3acd-9afa" value="0">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="3bdf-c8cf-70e2-e709" childId="1981-7a66-deea-8128" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="646f-8fca-3acd-9afa" value="0">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="3bdf-c8cf-70e2-e709" childId="1e6d-7aca-61d6-5768" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="646f-8fca-3acd-9afa" value="0">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="3bdf-c8cf-70e2-e709" childId="524a-f3f0-fe20-3b38" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="646f-8fca-3acd-9afa" value="0">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="3bdf-c8cf-70e2-e709" childId="ea10-ca91-6754-915f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
