@@ -489,12 +489,12 @@ in the list's own force.</readme>
           <modifiers>
             <modifier type="decrement" field="f2b7-9c89-2c0e-5427" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="2bdc-f9f1-3187-7398" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="7913-9b63-7657-5714" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="2bdc-f9f1-3187-7398" childId="0735-b9a2-ea5d-5424" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2124,12 +2124,12 @@ in the list's own force.</readme>
           <modifiers>
             <modifier type="decrement" field="1f49-9b19-336e-f966" value="2">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="a08f-8f84-203f-d524" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="8380-ea02-8760-d2ed" value="1" repeats="1" childId="a08f-8f84-203f-d524" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
             <modifier type="decrement" field="d32d-9a89-a7ee-a0c1" value="2">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="a08f-8f84-203f-d524" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="8380-ea02-8760-d2ed" value="1" repeats="1" childId="a08f-8f84-203f-d524" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
           </modifiers>

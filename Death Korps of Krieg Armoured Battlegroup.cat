@@ -677,12 +677,12 @@ taken in the list's own force.</readme>
           <modifiers>
             <modifier type="decrement" field="a7e8-bd21-f98b-f92c" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="a45e-3e90-7f16-b99e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="a4dd-5346-072f-193c" childId="a45e-3e90-7f16-b99e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="e7f7-b14b-becb-79d9" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="a45e-3e90-7f16-b99e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="a4dd-5346-072f-193c" childId="a45e-3e90-7f16-b99e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1125,12 +1125,12 @@ taken in the list's own force.</readme>
           <modifiers>
             <modifier type="decrement" field="85b9-f666-8801-4b46" value="2">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="59d0-c0a3-c07c-b9b0" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="003c-b21e-254e-345c" childId="59d0-c0a3-c07c-b9b0" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="3872-eb0d-4885-008e" value="2">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="59d0-c0a3-c07c-b9b0" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="003c-b21e-254e-345c" childId="59d0-c0a3-c07c-b9b0" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1634,12 +1634,12 @@ taken in the list's own force.</readme>
           <modifiers>
             <modifier type="decrement" field="cbbd-5d49-52d7-fcd3" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="34f4-334e-ad1d-664f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="d84a-3fa5-230e-b497" childId="34f4-334e-ad1d-664f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="8433-8a9a-c103-c68b" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="34f4-334e-ad1d-664f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="d84a-3fa5-230e-b497" childId="34f4-334e-ad1d-664f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>

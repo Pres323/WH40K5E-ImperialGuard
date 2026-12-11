@@ -989,12 +989,12 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <modifiers>
             <modifier type="decrement" field="8592-de24-ed44-6b83" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="0074-bbe6-4116-5212" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="6da8-c78f-3511-422f" childId="0074-bbe6-4116-5212" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="cc2d-ccf0-e39d-bc6c" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="0074-bbe6-4116-5212" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="6da8-c78f-3511-422f" childId="0074-bbe6-4116-5212" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -4488,12 +4488,12 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <modifiers>
             <modifier type="decrement" field="c63d-14f5-08ea-9049" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="998e-d5be-3030-1914" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="76d7-9a07-8917-5e56" childId="998e-d5be-3030-1914" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="cd07-f8ca-68aa-8229" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="998e-d5be-3030-1914" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="76d7-9a07-8917-5e56" childId="998e-d5be-3030-1914" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -16653,12 +16653,12 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <modifiers>
             <modifier type="set" field="hidden" value="false">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="2ae2-8c2e-16c5-7027" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="542d-5eaf-c4fe-dcc3" childId="2ae2-8c2e-16c5-7027" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="a31b-48b0-56cc-774d" value="0">
               <conditions>
-                <condition type="equalTo" value="0" field="selections" scope="self" childId="2ae2-8c2e-16c5-7027" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="0" field="selections" scope="542d-5eaf-c4fe-dcc3" childId="2ae2-8c2e-16c5-7027" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -20154,12 +20154,12 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <modifiers>
             <modifier type="decrement" field="1e60-f7c3-453b-fbb2" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="906b-ae6d-f623-aca8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="b0b0-911c-9c59-3c1d" childId="906b-ae6d-f623-aca8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="02c6-38f9-b592-c455" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="906b-ae6d-f623-aca8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="b0b0-911c-9c59-3c1d" childId="906b-ae6d-f623-aca8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -20559,12 +20559,12 @@ from; super-heavy vehicles are in the Apocalypse force.</readme>
           <modifiers>
             <modifier type="decrement" field="3aff-3ad7-d092-7d45" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="bbc4-bfc1-9282-1c23" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="d2f3-1d59-9d1e-03d5" childId="bbc4-bfc1-9282-1c23" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="3329-309b-64d8-926f" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="bbc4-bfc1-9282-1c23" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="d2f3-1d59-9d1e-03d5" childId="bbc4-bfc1-9282-1c23" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>

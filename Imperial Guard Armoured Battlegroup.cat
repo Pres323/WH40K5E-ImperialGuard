@@ -1311,12 +1311,12 @@ against Army Builder; where they differ the catalogue follows the book
           <modifiers>
             <modifier type="decrement" field="d714-eed8-d047-0b55" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="dbe7-fce5-de18-403e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="4438-e887-2bef-a5ce" childId="dbe7-fce5-de18-403e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="e25d-ad25-f100-7ea7" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="dbe7-fce5-de18-403e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="4438-e887-2bef-a5ce" childId="dbe7-fce5-de18-403e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1904,12 +1904,12 @@ against Army Builder; where they differ the catalogue follows the book
           <modifiers>
             <modifier type="decrement" field="1ee0-6654-c6ae-7cab" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="9db9-8eeb-f495-38e1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="c7ba-8fb4-dbb1-7c62" childId="9db9-8eeb-f495-38e1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="cdcf-f4a4-0bbb-7e16" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="9db9-8eeb-f495-38e1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="c7ba-8fb4-dbb1-7c62" childId="9db9-8eeb-f495-38e1" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>

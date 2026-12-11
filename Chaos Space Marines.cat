@@ -755,17 +755,17 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="set" field="0d59-ac3a-c955-b653" value="0">
               <conditions>
-                <condition type="equalTo" value="0" field="selections" scope="self" childId="366e-3378-a862-f44f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="0" field="selections" scope="fc5e-85e3-c72f-7fa0" childId="366e-3378-a862-f44f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="increment" field="0d59-ac3a-c955-b653" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="8275-9133-9e08-c329" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="fc5e-85e3-c72f-7fa0" childId="8275-9133-9e08-c329" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="0d59-a1e3-32d9-af0c" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="366e-3378-a862-f44f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="fc5e-85e3-c72f-7fa0" childId="366e-3378-a862-f44f" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1278,12 +1278,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="set" field="9df3-8714-6ad2-c9d6" value="0">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="9cf8-fe0f-cfcc-0823" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="93d3-cbc0-1b58-20a7" childId="9cf8-fe0f-cfcc-0823" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="5aba-6062-cefd-c41e" value="0">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="9cf8-fe0f-cfcc-0823" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="93d3-cbc0-1b58-20a7" childId="9cf8-fe0f-cfcc-0823" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1597,12 +1597,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="5f15-0aef-790f-ff56" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="df60-4413-255c-a542" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="4f6d-6d3a-be03-70f8" childId="df60-4413-255c-a542" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="increment" field="5f15-0aef-790f-ff56" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="4e2b-412e-2c25-a5d4" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="4f6d-6d3a-be03-70f8" childId="4e2b-412e-2c25-a5d4" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -1849,12 +1849,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="70de-d6d7-57bf-4549" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="cf39-9c15-ee9c-0ce8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="5668-5b12-a33f-8788" childId="cf39-9c15-ee9c-0ce8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="increment" field="70de-d6d7-57bf-4549" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="e254-21a0-e554-3185" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="5668-5b12-a33f-8788" childId="e254-21a0-e554-3185" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2862,18 +2862,18 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="dfe7-1193-edee-e394" value="1">
               <conditions>
-                <condition type="atLeast" value="10" field="selections" scope="self" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="10" field="selections" scope="7915-98e7-3d28-4f54" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="increment" field="dfe7-1193-edee-e394" value="1">
               <conditions>
-                <condition type="equalTo" value="9" field="selections" scope="self" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="6f1d-3eda-d68f-4da7" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="9" field="selections" scope="7915-98e7-3d28-4f54" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="7915-98e7-3d28-4f54" childId="6f1d-3eda-d68f-4da7" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="dfe7-1193-edee-e394" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="139e-fdbd-c0a2-782a" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="7915-98e7-3d28-4f54" childId="139e-fdbd-c0a2-782a" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2919,13 +2919,13 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="set" field="818b-ac6b-a7d0-0cda" value="0">
               <conditions>
-                <condition type="lessThan" value="9" field="selections" scope="self" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="lessThan" value="9" field="selections" scope="7915-98e7-3d28-4f54" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="818b-ac6b-a7d0-0cda" value="0">
               <conditions>
-                <condition type="equalTo" value="9" field="selections" scope="self" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-                <condition type="equalTo" value="0" field="selections" scope="self" childId="6f1d-3eda-d68f-4da7" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="9" field="selections" scope="7915-98e7-3d28-4f54" childId="fe9a-b466-5e97-ee6e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="0" field="selections" scope="7915-98e7-3d28-4f54" childId="6f1d-3eda-d68f-4da7" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -3072,13 +3072,13 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="set" field="3262-f37d-c0e3-6d8c" value="0">
               <conditions>
-                <condition type="atLeast" value="11" field="selections" scope="self" childId="5de1-0512-f416-485e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="11" field="selections" scope="b08b-3ae3-4b33-4cba" childId="5de1-0512-f416-485e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="3262-f37d-c0e3-6d8c" value="0">
               <conditions>
-                <condition type="equalTo" value="10" field="selections" scope="self" childId="5de1-0512-f416-485e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="fe0c-f081-a44a-98bb" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="10" field="selections" scope="b08b-3ae3-4b33-4cba" childId="5de1-0512-f416-485e" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="b08b-3ae3-4b33-4cba" childId="fe0c-f081-a44a-98bb" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -3377,12 +3377,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="6918-06e7-fdbe-8f0f" value="1">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="a5bb-e717-b553-a3fa" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="6414-4e85-6045-6b5e" value="1" repeats="1" childId="a5bb-e717-b553-a3fa" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
             <modifier type="increment" field="6918-06e7-fdbe-8f0f" value="1">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="7d48-569b-84d4-6a6b" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="6414-4e85-6045-6b5e" value="1" repeats="1" childId="7d48-569b-84d4-6a6b" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -5136,12 +5136,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="set" field="f541-b0d0-20be-933c" value="0">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="86dc-1a91-896a-596c" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="b162-fce0-153f-c1bf" childId="86dc-1a91-896a-596c" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="c0a2-3f09-a8fd-9c18" value="0">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="86dc-1a91-896a-596c" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="b162-fce0-153f-c1bf" childId="86dc-1a91-896a-596c" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -5252,7 +5252,7 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="290a-95cd-0abd-82d5" value="1">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="f3c8-7936-4e86-fa82" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="30ab-22b6-ac10-6a65" value="1" repeats="1" childId="f3c8-7936-4e86-fa82" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -5282,12 +5282,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="1755-fe68-947f-04ce" value="1">
               <conditions>
-                <condition type="atLeast" value="10" field="selections" scope="self" childId="f3c8-7936-4e86-fa82" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="10" field="selections" scope="30ab-22b6-ac10-6a65" childId="f3c8-7936-4e86-fa82" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="increment" field="1755-fe68-947f-04ce" value="1">
               <conditions>
-                <condition type="equalTo" value="9" field="selections" scope="self" childId="f3c8-7936-4e86-fa82" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="equalTo" value="9" field="selections" scope="30ab-22b6-ac10-6a65" childId="f3c8-7936-4e86-fa82" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
                 <condition type="atLeast" value="1" field="selections" scope="4a9c-6882-d65d-e5e0" childId="b162-fce0-153f-c1bf" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
@@ -5326,12 +5326,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="increment" field="99a5-30ac-a4ef-230d" value="1">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="f3c8-7936-4e86-fa82" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="30ab-22b6-ac10-6a65" value="1" repeats="1" childId="f3c8-7936-4e86-fa82" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
             <modifier type="decrement" field="99a5-30ac-a4ef-230d" value="1">
               <repeats>
-                <repeat field="selections" scope="self" value="1" repeats="1" childId="8c7e-e974-18e9-0719" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <repeat field="selections" scope="30ab-22b6-ac10-6a65" value="1" repeats="1" childId="8c7e-e974-18e9-0719" shared="true" roundUp="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -6056,12 +6056,12 @@ inside Apocalypse formations are not included.</readme>
           <modifiers>
             <modifier type="set" field="01e5-f2db-c28a-1c79" value="0">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="cebb-c8d7-7a8e-41aa" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="5b22-c85a-175e-7bb8" childId="cebb-c8d7-7a8e-41aa" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="set" field="4d81-6c0e-5552-dc75" value="0">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="cebb-c8d7-7a8e-41aa" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="5b22-c85a-175e-7bb8" childId="cebb-c8d7-7a8e-41aa" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>

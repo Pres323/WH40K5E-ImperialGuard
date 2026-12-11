@@ -1028,12 +1028,12 @@ the catalogue follows the book (nrgen/known_differences.yaml).</readme>
           <modifiers>
             <modifier type="decrement" field="2ae0-f9ca-0412-80ef" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="23d5-14c2-15e7-ea22" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="01cb-c5bf-7084-5721" childId="23d5-14c2-15e7-ea22" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="836f-64fa-e661-43d7" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="23d5-14c2-15e7-ea22" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="01cb-c5bf-7084-5721" childId="23d5-14c2-15e7-ea22" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2234,12 +2234,12 @@ the catalogue follows the book (nrgen/known_differences.yaml).</readme>
           <modifiers>
             <modifier type="decrement" field="5e1b-6e79-8ab5-3555" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="79ba-effb-7c30-63a8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="cb86-745d-0e1a-2c90" childId="79ba-effb-7c30-63a8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
             <modifier type="decrement" field="dc89-571a-9c43-e31c" value="1">
               <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="79ba-effb-7c30-63a8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+                <condition type="atLeast" value="1" field="selections" scope="cb86-745d-0e1a-2c90" childId="79ba-effb-7c30-63a8" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
               </conditions>
             </modifier>
           </modifiers>
